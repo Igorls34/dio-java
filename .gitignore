@@ -1,0 +1,13 @@
+# Compilação e binários
+bin/
+*.class
+
+# Logs e arquivos temporários
+*.log
+hs_err_pid*
+replay_pid*
+igor/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
